@@ -9,7 +9,7 @@ Day 1 :
 
 
 Day 2 :
-creation of fields to a custom object and linking the jobs to the accounts and how to create a list view.
+creation of fields to a custom object and linking the jobs to the accounts and how to create a list view and relationship between the objects such as master-detail, lookup relationships.
 Bonus challenge:
 Field's label : what I see the field name
 API Name : what i can use to access the value.
