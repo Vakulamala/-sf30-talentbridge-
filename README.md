@@ -14,3 +14,15 @@ Bonus challenge:
 Field's label : what I see the field name
 API Name : what i can use to access the value.
 <img width="1342" height="330" alt="image" src="https://github.com/user-attachments/assets/1585e920-79f3-4d0b-a048-a34412006ad8" />
+
+Day 3 :
+learnt about Roll-up Summary field and its relations
+Bonus Challenge :
+We cannot create a Roll-Up Summary field on Account because the relationship between Account (parent) and Job Opening (child) is a Lookup Relationship, not a Master-Detail Relationship. Salesforce Roll-Up Summary fields work only with Master-Detail relationships.
+
+Day 4 :
+Today, I learnt how to write a validation rule for a field, and how to write a formula.
+<img width="884" height="524" alt="image" src="https://github.com/user-attachments/assets/70117947-fb6e-446f-9239-f499397f43c0" />
+Bonus Challenge : 
+ISNEW() ensures that the validation rule blocks only the creation of a new Application for a closed Job Opening.
+Without ISNEW(): Existing Applications would also trigger the validation rule when someone edits them, preventing updates to applications that already exist for a job that has been closed.
