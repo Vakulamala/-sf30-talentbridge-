@@ -26,3 +26,7 @@ Today, I learnt how to write a validation rule for a field, and how to write a f
 Bonus Challenge : 
 ISNEW() ensures that the validation rule blocks only the creation of a new Application for a closed Job Opening.
 Without ISNEW(): Existing Applications would also trigger the validation rule when someone edits them, preventing updates to applications that already exist for a job that has been closed.
+
+Day 5 :
+learnt about creation of permission set and assign it to a another user and managing the object settings and field security to the application stage field.
+
