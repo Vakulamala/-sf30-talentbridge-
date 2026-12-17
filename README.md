@@ -30,3 +30,6 @@ Without ISNEW(): Existing Applications would also trigger the validation rule wh
 Day 5 :
 learnt about creation of permission set and assign it to a another user and managing the object settings and field security to the application stage field.
 
+Day 6 :
+Learnt about Flows and types and created the record triggered flow and how it is affected to the applications and UI of the Flows.
+<img width="344" height="484" alt="image" src="https://github.com/user-attachments/assets/3043166e-4b03-491f-99bb-175707db0b95" />
