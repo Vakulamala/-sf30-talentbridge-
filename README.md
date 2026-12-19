@@ -33,3 +33,10 @@ learnt about creation of permission set and assign it to a another user and mana
 Day 6 :
 Learnt about Flows and types and created the record triggered flow and how it is affected to the applications and UI of the Flows.
 <img width="344" height="484" alt="image" src="https://github.com/user-attachments/assets/3043166e-4b03-491f-99bb-175707db0b95" />
+
+Day 7 :
+learnt about how to open apex console and DML operations and difference between insert and database.insert() command and how to identify the debug logs 
+<img width="937" height="272" alt="image" src="https://github.com/user-attachments/assets/f7863ee6-7bda-4b0a-bbca-d733686693c5" />
+<img width="589" height="488" alt="image" src="https://github.com/user-attachments/assets/36095150-0483-4f00-9881-9339d1ea120f" />
+
+
