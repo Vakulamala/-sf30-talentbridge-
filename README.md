@@ -39,4 +39,51 @@ learnt about how to open apex console and DML operations and difference between 
 <img width="937" height="272" alt="image" src="https://github.com/user-attachments/assets/f7863ee6-7bda-4b0a-bbca-d733686693c5" />
 <img width="589" height="488" alt="image" src="https://github.com/user-attachments/assets/36095150-0483-4f00-9881-9339d1ea120f" />
 
+Day 8 :
+learnt about MAPS,LISTS,SET datatypes.
+String methods- toLower(),trim(),toUpper().
+how to write SOQL queries and read the output.
+
+Bonus Challenge :
+toLowerCase() converts emails to lowercase, and trim() removes leading and trailing spaces so that duplicate emails can be identified correctly.
+A Set stores only unique values, preventing the same duplicate email from appearing multiple times.
+
+Day 9:
+Relationship reference(parent -to-child, child-to-parent,__r.
+GROUPBY,ORDERBY in SOQL query.
+Bonus Challenge :
+Decimal minYears = 2;
+
+List<Candidate__c> candidates = [
+    SELECT Name, Email__c, Total_Experience__c
+    FROM Candidate__c
+    WHERE Total_Experience__c >= :minYears
+];
+
+System.debug(candidates);
+
+Bind variables separate user-supplied values from the query structure, reducing SOQL injection risks and avoiding manual string formatting.
+
+Day 10 :
+learnt about difference between insert, update, delete, upsert, undelete
+BONUS CHALLENGE :
+Candidate__c priya = new Candidate__c(
+    Name = 'Priya S',
+    Email__c = 'priya@example.com',
+    Total_Experience__c = 3
+);
+
+Database.UpsertResult result =
+    Database.upsert(priya, Candidate__c.Email__c, false);
+
+System.debug(result.isSuccess());
+if (!result.isSuccess()) {
+    System.debug(result.getErrors()[0].getMessage());
+}
+
+Salesforce finds multiple records matching the same External ID and cannot determine which record should be updated.
+
+If you also enabled the Unique property on Email, Salesforce will prevent you from creating the duplicate in the first place, typically with a DUPLICATE_VALUE error.
+
+
 
